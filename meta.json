@@ -1,0 +1,21 @@
+{
+  "repo": "stable-diffusion-webui-full-setup",
+  "product": "Stable Diffusion WebUI Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "stable-diffusion-webui",
+    "stable-diffusion-webui-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Stable Diffusion WebUI Full Setup"
+}
